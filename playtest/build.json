@@ -1,10 +1,10 @@
 {
- "build": "b89008b",
- "made": "2026-12-02T04:24:25+09:00",
+ "build": "6607718",
+ "made": "2026-12-02T05:24:10+09:00",
  "threads": false,
  "noindex": true,
  "play_log": true,
- "feedback": "https://docs.google.com/forms/d/e/1FAIpQLSc1GcH9syPehx3DxeJbis-gWTpn1_OOIchDH7dYScnszDgdsQ/viewform?usp=pp_url&entry.698284242=b89008b",
+ "feedback": "https://docs.google.com/forms/d/e/1FAIpQLSc1GcH9syPehx3DxeJbis-gWTpn1_OOIchDH7dYScnszDgdsQ/viewform?usp=pp_url&entry.698284242=6607718",
  "files": {
   "index.apple-touch-icon.png": {
    "bytes": 11944,
@@ -20,7 +20,7 @@
   },
   "index.html": {
    "bytes": 5673,
-   "sha256": "f9072b8aaf15211c5320369da7faeba08528d8c08c806ec421be40da9cdf171f"
+   "sha256": "527de100a231c07d73fc3f8614ae9f6f415c2b776eee8b4968acf4f8f8cb82c0"
   },
   "index.icon.png": {
    "bytes": 5700,
@@ -31,8 +31,8 @@
    "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
   },
   "index.pck": {
-   "bytes": 39867944,
-   "sha256": "3193c900edc8d4df5cfd4dd57802e801c0def026116fa595999f47f5929dad56"
+   "bytes": 39868312,
+   "sha256": "1ad219ff6e18e085f195316040b8960b19282f5b4561c939d79b4cb65918aca3"
   },
   "index.png": {
    "bytes": 21443,
