@@ -1,23 +1,26 @@
-# Heroless Party · Web Demo
+# Heroless Party
 
-[Play in your browser](https://kkopuk78.github.io/hero-party-chroma-demo/)
+[Play in your browser](https://kkopuk78.github.io/hero-party-chroma-demo/) (no download, English and Korean)
 
-[Download the 60-second gameplay video](https://github.com/kkopuk78/hero-party-chroma-demo/releases/download/demo-v0.1/gameplay.mp4)
+Downloads: [Windows build](https://github.com/kkopuk78/hero-party-chroma-demo/releases/download/v1.0-chroma/HerolessParty-Windows-6607718.zip) · [Web build](https://github.com/kkopuk78/hero-party-chroma-demo/releases/download/v1.0-chroma/HerolessParty-Web-6607718.zip)
 
-![Gameplay screenshot](thumbnail.png)
+![Heroless Party](thumbnail.png)
 
-The prophesied hero is missing. As the guild's tactician, guide four companions who fight on their own. Set a party-wide stance, mark a focus target, and place a rally point. Their flaws sometimes lead to unexpected choices.
+The foretold hero is gone. Lead the party that stayed: give orders, not commands - your companions fight their own way.
 
-This is a work-in-progress web demo for the Chroma Awards 2027. It uses rule-based companion behavior. The planned optional local model for the future Steam release is not part of this browser version.
+Heroless Party is a real-time tactics roguelite. As the guild's tactician you set stances, rally points and focus targets, slow time to think, and take direct control of one companion at a time. Your companions have flaws, and they will improvise. A run takes about 10-15 minutes.
 
 | Control | Action |
 | --- | --- |
-| Click a route card | Choose the next path |
+| Mouse | Select companions, click open ground to rally, click an enemy to focus |
 | 1 / 2 / 3 | Guard / Balance / Assault |
-| Click an enemy | Mark focus target |
-| Click empty battlefield | Move rally point |
-| Hold Space | Slow time while the meter lasts |
-| F1 | English / Korean |
+| Hold Space | Slow time |
+| One companion selected | WASD or right-click to move, Q to aim their signature, Tab to hand the lead on |
+| K | Party and skills |
+| Esc | Menu |
 | M | Sound on / off |
+| F1 | English / Korean |
 
-Built with Godot 4.7.2. Korean text uses Noto Sans KR under the [SIL Open Font License 1.1](licenses/NotoSansKR-OFL.txt). Art was created with AI image tools for this prototype; audio was synthesized specifically for this game. Source code and design documents are kept in a separate private repository.
+Built with Godot 4.7.2 (MIT). Korean text uses Noto Sans KR under the [SIL Open Font License 1.1](licenses/NotoSansKR-OFL.txt). Art was made with OpenAI image generation and sound with ElevenLabs, both directed and chosen by the creator; nothing is generated while you play. Source code and design documents are kept in a separate private repository.
+
+Build `6607718`. The observation build used for playtests stays at [playtest/](https://kkopuk78.github.io/hero-party-chroma-demo/playtest/).
